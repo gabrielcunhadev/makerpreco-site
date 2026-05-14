@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Maker Preço 3D — Calculadora de preço para impressão 3D. Calcule custos de material, energia, depreciação e margem de lucro."
+    />
+    <meta name="theme-color" content="#0B1020" />
+
+    <title>Maker Preço 3D — Calculadora de preço para impressão 3D</title>
+
+    <!-- Tudo em caminhos relativos (funciona em subdomínio ou subdiretório). -->
+    <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header" aria-label="Cabeçalho">
+        <div class="brand" aria-label="Marca">
+          <img class="brand__logo" src="assets/icon.svg" alt="Ícone do Maker Preço 3D" />
+          <div class="brand__text">
+            <div class="brand__name">Maker Preço 3D</div>
+            <div class="brand__tag">Calculadora de preço para impressão 3D</div>
+          </div>
+        </div>
+
+        <!-- ÚNICO ícone de navegação: Política de Privacidade -->
+        <a class="icon-link" href="privacy-policy/" aria-label="Política de Privacidade" title="Política de Privacidade">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path
+              d="M12 2.5l7 3.5v6.3c0 5-3 9.3-7 10.7-4-1.4-7-5.7-7-10.7V6L12 2.5z"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M9.5 12.4l1.8 1.9 3.6-4"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+      </header>
+
+      <section class="hero" aria-label="Apresentação">
+        <div class="card hero__main">
+          <div class="kicker"><span class="kicker__dot" aria-hidden="true"></span> Calculadora completa • offline</div>
+          <h1>Preço certo para suas impressões 3D, sem complicação.</h1>
+          <p class="lead">
+            O <strong>Maker Preço 3D</strong> ajuda você a estimar o preço de venda de peças impressas em 3D com base em custos reais: material,
+            energia, depreciação/manutenção, impostos e margem de lucro.
+          </p>
+
+          <div class="pills" aria-label="Destaques">
+            <div class="pill" title="Funciona predominantemente offline">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 12a8 8 0 0116 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                <path d="M7 12a5 5 0 0110 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                <path d="M10 12a2 2 0 014 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                <path d="M12 20v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+              Offline primeiro
+            </div>
+            <div class="pill" title="Mostra o detalhamento de custos">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M6 7h12M6 12h12M6 17h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+              Breakdown detalhado
+            </div>
+            <div class="pill" title="Valores salvos localmente no dispositivo">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M7 4h10a2 2 0 012 2v14l-7-3-7 3V6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              </svg>
+              Salva seus dados
+            </div>
+            <div class="pill" title="Plano Pro opcional (compra única)">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 3l2.2 6.2H21l-5 3.8 1.9 6-5.9-3.9-5.9 3.9 1.9-6-5-3.8h6.8L12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              </svg>
+              Pro opcional
+            </div>
+          </div>
+        </div>
+
+        <aside class="card hero__side" aria-label="Resumo">
+          <div class="side-box">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:14px">
+              <div>
+                <h2>Feito para makers</h2>
+                <p>
+                  Ideal para quem imprime sob encomenda, vende em marketplaces ou quer padronizar os cálculos do dia a dia.
+                </p>
+              </div>
+              <div class="side-box__logo" aria-hidden="true">
+                <img src="assets/icon.svg" alt="" />
+              </div>
+            </div>
+
+            <div>
+              <div class="badge" title="Contato">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M4 6h16v12H4V6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                  <path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                suporte@vaibecode.com.br
+              </div>
+              <p class="small" style="margin:10px 0 0">
+                Disponível em breve. Sem anúncios, sem rastreamento — foco total no cálculo.
+              </p>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="card section" aria-label="Recursos">
+        <h2>Recursos</h2>
+        <div class="grid" role="list">
+          <div class="feature" role="listitem">
+            <h3>Cálculo completo</h3>
+            <p>Material, energia, depreciação/manutenção, mão de obra, taxas, impostos, frete e margem de lucro.</p>
+          </div>
+          <div class="feature" role="listitem">
+            <h3>Detalhamento claro</h3>
+            <p>Veja cada componente do preço e entenda o impacto de cada parâmetro no valor final.</p>
+          </div>
+          <div class="feature" role="listitem">
+            <h3>Persistência local</h3>
+            <p>O app salva seus parâmetros no dispositivo para você retomar rapidamente o último cenário.</p>
+          </div>
+          <div class="feature" role="listitem">
+            <h3>Projetos e histórico</h3>
+            <p>Organize cálculos e revisite resultados. (Alguns limites podem existir no plano gratuito.)</p>
+          </div>
+          <div class="feature" role="listitem">
+            <h3>Exportação</h3>
+            <p>Gere relatórios e compartilhe quando precisar. Exportação avançada pode depender do plano Pro.</p>
+          </div>
+          <div class="feature" role="listitem">
+            <h3>Privacidade em primeiro lugar</h3>
+            <p>Sem analytics, sem anúncios e sem conta. A compra Pro (opcional) é processada pelo Google Play.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="card footer" aria-label="Rodapé">
+        <div class="small">
+          © 2026 Maker Preço 3D • VaiBeCode
+        </div>
+        <div class="small">
+          Política de Privacidade: acesse pelo ícone no topo
+        </div>
+      </footer>
+    </div>
+
+    <!-- Sem JS: o ano está fixo para evitar scripts (e reduzir riscos no deploy). -->
+  </body>
+</html>
+
